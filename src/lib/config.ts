@@ -1,7 +1,7 @@
 // Application configuration
 export const config = {
   // API Base URL - uses environment variable with fallback to localhost for development
-  apiBaseUrl: import.meta.env.VITE_API_BASE_URL || 'http://localhost:8082',
+  apiBaseUrl: import.meta.env.VITE_API_BASE_URL || 'https://shophub-backend-lqft.onrender.com',
   
   // Environment detection
   isDevelopment: import.meta.env.DEV,
